@@ -13,3 +13,15 @@ Råkade spara över ett sekvensdiagram som visade startsidan med ett som visade 
 
 ## Vad ska jag göra nästa gång?
 Fortsätta med sekvensdiagramen, skapa en databas och börja koda i visual studio code.
+
+##Inlägg 2 
+Datum 2019-02-21
+
+## Vad har jag gjort?
+Jag har gjort en databas för inloggningssystemet, gjort så att registrering av ny användare fungerar. 
+
+##Vilka problem hade jag?
+Kunde inte logga in med det kontot jag hade skapat.
+
+## Vad ska jag göra nästa gång?
+Åtgärda inloggnings felet och fortsätta med att lägga till så man kan göra olika blogg inlägg när man väl är inloggad.
